@@ -24,4 +24,4 @@ jobs:
           GOOGLE_APPLICATION_CREDENTIALS: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
         run: |
           echo "${GOOGLE_APPLICATION_CREDENTIALS}" > "${HOME}/firebase-key.json"
-          firebase deploy --token "$(cat ${HOME}/firebase-key.json)"
+          firebase deploy --token "$(cat ${HOME}/firebase-key.json)" 
